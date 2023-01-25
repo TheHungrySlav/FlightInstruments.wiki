@@ -14,3 +14,5 @@ Issues: Function outputs are tuples, convert to ints
 
 January 25, 2023 
 Attempting to fix issue where int current_airspeed is being converted into a tuple
+Fixed issue
+Program fully operational
